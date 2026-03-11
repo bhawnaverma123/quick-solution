@@ -1,0 +1,8 @@
+# Sample sales data for testing
+Product,Quarter,Sales,Revenue
+Widget A,Q1,150,45000
+Widget B,Q1,200,60000
+Widget C,Q1,75,22500
+Widget A,Q2,180,54000
+Widget B,Q2,220,66000
+Widget C,Q2,90,27000
